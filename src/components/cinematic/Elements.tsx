@@ -16,7 +16,7 @@ import waterMacro from "@/assets/water-macro.jpg";
 import fireNormal from "@/assets/fire-normal.jpg";
 import fireCpply from "@/assets/fire-cpply.jpg";
 import pressure from "@/assets/pressure.jpg";
-import { cn } from "@/lib/utils";
+import { assetUrl, cn } from "@/lib/utils";
 
 const gold = "#C5A47A";
 
@@ -42,7 +42,7 @@ export function Water() {
   return (
     <section id="water" ref={ref} className="relative min-h-screen overflow-hidden bg-charcoal">
       <motion.img
-        src={waterMacro}
+        src={assetUrl(waterMacro)}
         alt="Water droplets on a CP Ply surface demonstrating WBRT resistance"
         width={1600}
         height={1000}
@@ -134,7 +134,7 @@ export function Fire() {
         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
       >
         <img
-          src={fireNormal}
+          src={assetUrl(fireNormal)}
           alt="Ordinary plywood burning under fire"
           width={960}
           height={1200}
@@ -178,7 +178,7 @@ export function Fire() {
         transition={{ duration: 1.2, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
       >
         <img
-          src={fireCpply}
+          src={assetUrl(fireCpply)}
           alt="CP Ply surface staying composed under extreme heat"
           width={960}
           height={1200}
@@ -237,7 +237,7 @@ export function Pressure() {
   return (
     <section ref={ref} className="relative h-screen overflow-hidden bg-charcoal">
       <motion.img
-        src={pressure}
+        src={assetUrl(pressure)}
         alt="Industrial press testing CP Ply under massive weight"
         width={1600}
         height={1000}

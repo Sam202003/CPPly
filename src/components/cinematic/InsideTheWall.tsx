@@ -2,7 +2,7 @@ import { motion } from "motion/react";
 import { ArrowRight, Layers, Leaf, Shield, Target } from "lucide-react";
 import livingRoom from "@/assets/livingroom.png";
 import plywoodLayers from "@/assets/plywoodpanellayers.png";
-import { cn } from "@/lib/utils";
+import { assetUrl, cn } from "@/lib/utils";
 
 const gold = "#C5A47A";
 
@@ -34,7 +34,7 @@ export function InsideTheWall() {
   return (
     <section id="dissolve" className="relative min-h-screen overflow-hidden bg-charcoal">
       <img
-        src={livingRoom}
+        src={assetUrl(livingRoom)}
         alt="Luxury living room with wood media wall and warm ambient lighting"
         className="absolute inset-0 h-full w-full object-cover"
       />
@@ -82,7 +82,7 @@ export function InsideTheWall() {
             className="relative flex items-center justify-center lg:justify-end"
           >
             <img
-              src={plywoodLayers}
+              src={assetUrl(plywoodLayers)}
               alt="Exploded view of CP Ply panel layers: premium veneer, core, bonding and balancing layer"
               className="w-full max-w-[min(100%,36rem)] object-contain"
             />

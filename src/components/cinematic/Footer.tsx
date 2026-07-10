@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "motion/react";
 import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
 import type { ReactNode } from "react";
@@ -5,23 +7,23 @@ import brownPlywood from "@/assets/brownplywood.png";
 import cpPlyLogo from "@/assets/CP PLY LOGO.png";
 import pandaFooter from "@/assets/panda-footer.png";
 import woodBarkLogo from "@/assets/woodbarklogo.png";
-import { cn } from "@/lib/utils";
+import { assetUrl, cn } from "@/lib/utils";
 
 const gold = "#C5A47A";
 
 const exploreLinks = [
-  { label: "Home", href: "#" },
-  { label: "About Us", href: "#about" },
-  { label: "Products", href: "#engineering" },
-  { label: "Solutions", href: "#water" },
-  { label: "Gallery", href: "#story" },
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+  { label: "Products", href: "/products" },
+  { label: "Solutions", href: "/solutions" },
+  { label: "Gallery", href: "/#story" },
 ] as const;
 
 const solutionLinks = [
-  { label: "Inside the Wall", href: "#dissolve" },
-  { label: "Engineering", href: "#engineering" },
-  { label: "WBRT Technology", href: "#water" },
-  { label: "Fire Resistance", href: "#fire" },
+  { label: "Inside the Wall", href: "/#dissolve" },
+  { label: "Engineering", href: "/#engineering" },
+  { label: "WBRT Technology", href: "/#water" },
+  { label: "Fire Resistance", href: "/#fire" },
 ] as const;
 
 const legalLinks = [
@@ -68,7 +70,7 @@ export function Footer() {
     <footer id="contact" className="relative scroll-mt-20 overflow-hidden bg-[#0b0b0b] text-white">
       <div
         className="absolute inset-0 bg-cover bg-center opacity-25"
-        style={{ backgroundImage: `url(${brownPlywood})` }}
+        style={{ backgroundImage: `url(${assetUrl(brownPlywood)})` }}
         aria-hidden
       />
       <div className="absolute inset-0 bg-gradient-to-b from-charcoal/80 via-[#0b0b0b]/95 to-[#0b0b0b]" />
@@ -117,7 +119,7 @@ export function Footer() {
         >
           <div className="lg:col-span-4">
             <img
-              src={cpPlyLogo}
+              src={assetUrl(cpPlyLogo)}
               alt="CP Ply"
               className="h-11 w-auto object-contain brightness-0 invert"
             />
@@ -125,7 +127,7 @@ export function Footer() {
               Honestly Built Ply. Engineered for the spaces that deserve better than ordinary.
             </p>
             <img
-              src={woodBarkLogo}
+              src={assetUrl(woodBarkLogo)}
               alt=""
               aria-hidden
               className="mt-8 h-16 w-16 object-contain opacity-90"
@@ -209,7 +211,7 @@ export function Footer() {
           </div>
 
           <img
-            src={pandaFooter}
+            src={assetUrl(pandaFooter)}
             alt="The CP Ply panda resting on plywood"
             width={800}
             height={800}

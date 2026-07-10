@@ -1,6 +1,7 @@
 import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
 import factory from "@/assets/factory.jpg";
+import { assetUrl } from "@/lib/utils";
 
 const facts = [
   { value: "1987", label: "Founded" },
@@ -18,7 +19,7 @@ export function Factory() {
   return (
     <section ref={ref} className="relative min-h-screen overflow-hidden bg-charcoal">
       <motion.img
-        src={factory}
+        src={assetUrl(factory)}
         alt="Aerial view of the CP Ply automated manufacturing plant at dusk"
         width={1920}
         height={1080}

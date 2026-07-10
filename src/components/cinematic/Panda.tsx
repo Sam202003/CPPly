@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import pandaSuit from "@/assets/panda-suit.jpg";
+import { assetUrl } from "@/lib/utils";
 
 /** Scene 8 — meet the Panda */
 export function Panda() {
@@ -47,7 +48,7 @@ export function Panda() {
           transition={{ duration: 1.8, ease: [0.16, 1, 0.3, 1] }}
         >
           <img
-            src={pandaSuit}
+            src={assetUrl(pandaSuit)}
             alt="The CP Ply panda in a tailored black suit"
             width={1200}
             height={1504}

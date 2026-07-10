@@ -4,6 +4,7 @@ import interiorKitchen from "@/assets/interior-kitchen.jpg";
 import interiorWardrobe from "@/assets/interior-wardrobe.jpg";
 import interiorLiving from "@/assets/interior-living.jpg";
 import plywoodExploded from "@/assets/plywood-exploded.jpg";
+import { assetUrl } from "@/lib/utils";
 
 /** Scene 2 — camera moves through the villa */
 export function Interiors() {
@@ -19,9 +20,9 @@ export function Interiors() {
     <section id="story" ref={ref} className="relative h-[320vh] bg-background">
       <div className="sticky top-0 h-screen overflow-hidden">
         {[
-          { src: interiorKitchen, opacity: o1, alt: "Luxury kitchen with warm walnut cabinetry" },
-          { src: interiorWardrobe, opacity: o2, alt: "Floor to ceiling oak wardrobes" },
-          { src: interiorLiving, opacity: o3, alt: "Minimal living room with wood slat wall" },
+          { src: assetUrl(interiorKitchen), opacity: o1, alt: "Luxury kitchen with warm walnut cabinetry" },
+          { src: assetUrl(interiorWardrobe), opacity: o2, alt: "Floor to ceiling oak wardrobes" },
+          { src: assetUrl(interiorLiving), opacity: o3, alt: "Minimal living room with wood slat wall" },
         ].map((img) => (
           <motion.div key={img.alt} style={{ opacity: img.opacity }} className="absolute inset-0">
             <motion.img
@@ -80,7 +81,7 @@ export function Dissolve() {
       <div className="sticky top-0 h-screen overflow-hidden">
         <motion.div style={{ opacity: coreOpacity }} className="absolute inset-0">
           <motion.img
-            src={plywoodExploded}
+            src={assetUrl(plywoodExploded)}
             alt="Plywood layers revealed inside the wall"
             width={1600}
             height={1000}
@@ -91,7 +92,7 @@ export function Dissolve() {
         </motion.div>
         <motion.div style={{ opacity: roomOpacity, filter: roomBlur }} className="absolute inset-0">
           <img
-            src={interiorLiving}
+            src={assetUrl(interiorLiving)}
             alt="Living room before the walls dissolve"
             width={1600}
             height={1000}

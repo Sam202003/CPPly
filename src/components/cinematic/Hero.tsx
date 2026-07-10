@@ -1,7 +1,8 @@
 import { motion, useScroll, useTransform } from "motion/react";
 import { Play } from "lucide-react";
 import { useCallback, useRef } from "react";
-import heroVideo from "@/assets/Why_are_uh_chnging_the_image_o.mp4";
+
+const heroVideo = "/videos/hero.mp4";
 
 const HERO_VIDEO_START = 5;
 

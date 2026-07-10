@@ -4,7 +4,7 @@ import type { CSSProperties } from "react";
 import aboutImage from "@/assets/hero2.png";
 import brownPlywood from "@/assets/brownplywood.png";
 import woodBarkLogo from "@/assets/woodbarklogo.png";
-import { cn } from "@/lib/utils";
+import { assetUrl, cn } from "@/lib/utils";
 
 const gold = "#B89C7E";
 
@@ -62,7 +62,7 @@ export function About() {
     <section
       id="about"
       className="relative scroll-mt-20 bg-[#121212] bg-cover bg-center py-16 lg:flex lg:h-screen lg:max-h-screen lg:min-h-0 lg:flex-col lg:justify-center lg:overflow-hidden lg:py-6"
-      style={{ backgroundImage: `url(${brownPlywood})` }}
+      style={{ backgroundImage: `url(${assetUrl(brownPlywood)})` }}
     >
       <div className="absolute inset-0 bg-[#121212]/35" aria-hidden />
       <div className="relative z-10 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col lg:justify-center">
@@ -131,7 +131,7 @@ export function About() {
         >
           <div className="relative overflow-hidden rounded-[12px] lg:max-h-[min(46vh,22rem)]">
             <img
-              src={aboutImage}
+              src={assetUrl(aboutImage)}
               alt="Luxury interior with warm wood cabinetry and mountain views"
               width={1200}
               height={900}
@@ -143,7 +143,7 @@ export function About() {
               <div className="w-full max-w-[34rem] rounded-lg border border-white/[0.08] bg-[#232323]/95 px-4 py-3.5 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.75)] backdrop-blur-md sm:px-5 sm:py-4">
                 <div className="flex items-center gap-3.5 sm:gap-4">
                   <img
-                    src={woodBarkLogo}
+                    src={assetUrl(woodBarkLogo)}
                     alt=""
                     aria-hidden
                     width={717}

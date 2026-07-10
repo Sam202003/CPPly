@@ -3,20 +3,21 @@ import { useRef } from "react";
 import productPlatinum from "@/assets/product-platinum.jpg";
 import productMarine from "@/assets/product-marine.jpg";
 import productFlexi from "@/assets/product-flexi.jpg";
+import { assetUrl } from "@/lib/utils";
 
 const products = [
   {
-    src: productPlatinum,
+    src: assetUrl(productPlatinum),
     name: "CP Platinum 710",
     specs: ["BWP Marine Grade", "19 mm", "100% Hardwood Core"],
   },
   {
-    src: productMarine,
+    src: assetUrl(productMarine),
     name: "CP Marine Elite",
     specs: ["IS 710", "12 – 25 mm", "WBRT Treated"],
   },
   {
-    src: productFlexi,
+    src: assetUrl(productFlexi),
     name: "CP Flexi Form",
     specs: ["Bendable Core", "6 – 8 mm", "Zero Core Gaps"],
   },

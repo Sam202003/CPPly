@@ -5,14 +5,15 @@ import appOffice from "@/assets/app-office.jpg";
 import appHospital from "@/assets/app-hospital.jpg";
 import appRetail from "@/assets/app-retail.jpg";
 import appMarine from "@/assets/app-marine.jpg";
+import { assetUrl } from "@/lib/utils";
 
 const spaces = [
-  { src: appHome, title: "Luxury Home", index: "01" },
-  { src: appHotel, title: "Hotel", index: "02" },
-  { src: appOffice, title: "Corporate Office", index: "03" },
-  { src: appHospital, title: "Hospital", index: "04" },
-  { src: appRetail, title: "Retail", index: "05" },
-  { src: appMarine, title: "Marine", index: "06" },
+  { src: assetUrl(appHome), title: "Luxury Home", index: "01" },
+  { src: assetUrl(appHotel), title: "Hotel", index: "02" },
+  { src: assetUrl(appOffice), title: "Corporate Office", index: "03" },
+  { src: assetUrl(appHospital), title: "Hospital", index: "04" },
+  { src: assetUrl(appRetail), title: "Retail", index: "05" },
+  { src: assetUrl(appMarine), title: "Marine", index: "06" },
 ];
 
 /** Scene 11 — applications, full-screen stacked cards */
